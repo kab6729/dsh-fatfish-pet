@@ -1,0 +1,50 @@
+{
+  "name": "dsh-fatfish-pet",
+  "version": "1.2.0",
+  "description": "大肥鱼桌宠 v1.1.0：心潮情绪 + 灵魂卡统一人设 + 安卓悬浮球桌宠（family 式动作：漫游/Q弹/甩抛反弹/随机动作/点播，支持 webm 形象包）+ B站只读工具 + 观影（字幕+官方截图帧+外接视觉模型逐帧理解，经历写进原识海与 mind-sea 共库）+ 心潮日记 + dsh-qq-bot 适配，统一前端。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "assets",
+    "locale",
+    "icon.svg",
+    "icon.png",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "mood",
+    "persona",
+    "pet",
+    "bilibili",
+    "qq",
+    "companion"
+  ],
+  "license": "MIT",
+  "engines": {
+    "dsh": ">=0.1.7-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [],
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "private": true
+}

@@ -1,0 +1,795 @@
+{
+  "name": "大肥鱼",
+  "actions": [
+    {
+      "id": "idle",
+      "label": "待机呼吸",
+      "webm": "idle.webm",
+      "category": "基础"
+    },
+    {
+      "id": "sleep",
+      "label": "打瞌睡",
+      "webm": "sleep.webm",
+      "category": "小动作"
+    },
+    {
+      "id": "eat",
+      "label": "吃白饭",
+      "webm": "eat.webm",
+      "category": "吃什么"
+    },
+    {
+      "id": "spin",
+      "label": "转圈圈",
+      "webm": "spin.webm",
+      "category": "小动作"
+    },
+    {
+      "id": "roam",
+      "label": "奔跑",
+      "webm": "roam.webm",
+      "category": "基础"
+    },
+    {
+      "id": "work",
+      "label": "写代码",
+      "webm": "work.webm",
+      "category": "小动作"
+    },
+    {
+      "id": "dance",
+      "label": "宅舞",
+      "webm": "dance.webm",
+      "category": "玩耍"
+    },
+    {
+      "id": "look",
+      "label": "东张西望",
+      "webm": "look.webm",
+      "category": "基础"
+    },
+    {
+      "id": "cheer",
+      "label": "雀跃庆祝",
+      "webm": "cheer.webm",
+      "category": "基础"
+    },
+    {
+      "id": "sad",
+      "label": "垂头叹气",
+      "webm": "sad.webm",
+      "category": "基础"
+    },
+    {
+      "id": "click-happy",
+      "label": "点击回应-开心跃动",
+      "webm": "click-happy.webm",
+      "category": "点击回应"
+    },
+    {
+      "id": "click-shy",
+      "label": "点击回应-害羞惊讶",
+      "webm": "click-shy.webm",
+      "category": "点击回应"
+    },
+    {
+      "id": "click-angry",
+      "label": "点击回应-傲娇生气",
+      "webm": "click-angry.webm",
+      "category": "点击回应"
+    },
+    {
+      "id": "click-tickle",
+      "label": "点击回应-挠痒咯咯笑",
+      "webm": "click-tickle.webm",
+      "category": "点击回应"
+    },
+    {
+      "id": "click-wave",
+      "label": "点击回应-元气挥手",
+      "webm": "click-wave.webm",
+      "category": "点击回应"
+    },
+    {
+      "id": "fam-001",
+      "label": "三球抛接",
+      "webm": "fam-001.webm",
+      "category": "玩耍"
+    },
+    {
+      "id": "fam-002",
+      "label": "下五子棋",
+      "webm": "fam-002.webm",
+      "category": "玩耍"
+    },
+    {
+      "id": "fam-003",
+      "label": "东张西望",
+      "webm": "fam-003.webm",
+      "category": "基础"
+    },
+    {
+      "id": "fam-004",
+      "label": "中秋赏月吃月饼",
+      "webm": "fam-004.webm",
+      "category": "时节"
+    },
+    {
+      "id": "fam-005",
+      "label": "优雅女仆舞",
+      "webm": "fam-005.webm",
+      "category": "玩耍"
+    },
+    {
+      "id": "fam-006",
+      "label": "余额-分文不剩",
+      "webm": "fam-006.webm",
+      "category": "其他"
+    },
+    {
+      "id": "fam-007",
+      "label": "余额-数金皱眉",
+      "webm": "fam-007.webm",
+      "category": "其他"
+    },
+    {
+      "id": "fam-008",
+      "label": "余额-袋空如洗",
+      "webm": "fam-008.webm",
+      "category": "其他"
+    },
+    {
+      "id": "fam-009",
+      "label": "余额-金袋叮当",
+      "webm": "fam-009.webm",
+      "category": "其他"
+    },
+    {
+      "id": "fam-010",
+      "label": "余额-钱袋如常",
+      "webm": "fam-010.webm",
+      "category": "其他"
+    },
+    {
+      "id": "fam-011",
+      "label": "余额-钱袋满溢",
+      "webm": "fam-011.webm",
+      "category": "其他"
+    },
+    {
+      "id": "fam-012",
+      "label": "偷吃零食被抓住",
+      "webm": "fam-012.webm",
+      "category": "小动作"
+    },
+    {
+      "id": "fam-013",
+      "label": "写代码",
+      "webm": "fam-013.webm",
+      "category": "小动作"
+    },
+    {
+      "id": "fam-014",
+      "label": "写福字",
+      "webm": "fam-014.webm",
+      "category": "时节"
+    },
+    {
+      "id": "fam-015",
+      "label": "凭空生花",
+      "webm": "fam-015.webm",
+      "category": "玩耍"
+    },
+    {
+      "id": "fam-016",
+      "label": "动物环绕",
+      "webm": "fam-016.webm",
+      "category": "玩耍"
+    },
+    {
+      "id": "fam-017",
+      "label": "原地专心玩魔方",
+      "webm": "fam-017.webm",
+      "category": "玩耍"
+    },
+    {
+      "id": "fam-018",
+      "label": "原地小憩沉眠",
+      "webm": "fam-018.webm",
+      "category": "小动作"
+    },
+    {
+      "id": "fam-019",
+      "label": "原地左转奔跑",
+      "webm": "fam-019.webm",
+      "category": "其他"
+    },
+    {
+      "id": "fam-020",
+      "label": "原地敲击桌面互动",
+      "webm": "fam-020.webm",
+      "category": "小动作"
+    },
+    {
+      "id": "fam-021",
+      "label": "原地漂浮踏步",
+      "webm": "fam-021.webm",
+      "category": "其他"
+    },
+    {
+      "id": "fam-022",
+      "label": "原地跳跃抓碎头顶物品",
+      "webm": "fam-022.webm",
+      "category": "玩耍"
+    },
+    {
+      "id": "fam-023",
+      "label": "原地蹲下玩玩具汽车",
+      "webm": "fam-023.webm",
+      "category": "玩耍"
+    },
+    {
+      "id": "fam-024",
+      "label": "原地重力下蹲压缩",
+      "webm": "fam-024.webm",
+      "category": "小动作"
+    },
+    {
+      "id": "fam-025",
+      "label": "变鸽子",
+      "webm": "fam-025.webm",
+      "category": "玩耍"
+    },
+    {
+      "id": "fam-026",
+      "label": "可爱宅舞",
+      "webm": "fam-026.webm",
+      "category": "玩耍"
+    },
+    {
+      "id": "fam-027",
+      "label": "吃Token",
+      "webm": "fam-027.webm",
+      "category": "吃什么"
+    },
+    {
+      "id": "fam-028",
+      "label": "吃冰淇淋融化",
+      "webm": "fam-028.webm",
+      "category": "吃什么"
+    },
+    {
+      "id": "fam-029",
+      "label": "吃午餐",
+      "webm": "fam-029.webm",
+      "category": "吃什么"
+    },
+    {
+      "id": "fam-030",
+      "label": "吃大闸蟹",
+      "webm": "fam-030.webm",
+      "category": "吃什么"
+    },
+    {
+      "id": "fam-031",
+      "label": "吃年糕",
+      "webm": "fam-031.webm",
+      "category": "时节"
+    },
+    {
+      "id": "fam-032",
+      "label": "吃早餐",
+      "webm": "fam-032.webm",
+      "category": "吃什么"
+    },
+    {
+      "id": "fam-033",
+      "label": "吃晚餐",
+      "webm": "fam-033.webm",
+      "category": "吃什么"
+    },
+    {
+      "id": "fam-034",
+      "label": "吃汤圆",
+      "webm": "fam-034.webm",
+      "category": "时节"
+    },
+    {
+      "id": "fam-035",
+      "label": "吃白饭",
+      "webm": "fam-035.webm",
+      "category": "吃什么"
+    },
+    {
+      "id": "fam-036",
+      "label": "吃粽子",
+      "webm": "fam-036.webm",
+      "category": "时节"
+    },
+    {
+      "id": "fam-037",
+      "label": "吃糖葫芦",
+      "webm": "fam-037.webm",
+      "category": "吃什么"
+    },
+    {
+      "id": "fam-038",
+      "label": "吃腊八粥",
+      "webm": "fam-038.webm",
+      "category": "时节"
+    },
+    {
+      "id": "fam-039",
+      "label": "吃西瓜",
+      "webm": "fam-039.webm",
+      "category": "吃什么"
+    },
+    {
+      "id": "fam-040",
+      "label": "吃重阳糕",
+      "webm": "fam-040.webm",
+      "category": "时节"
+    },
+    {
+      "id": "fam-041",
+      "label": "吃长寿面",
+      "webm": "fam-041.webm",
+      "category": "吃什么"
+    },
+    {
+      "id": "fam-042",
+      "label": "吃青团",
+      "webm": "fam-042.webm",
+      "category": "时节"
+    },
+    {
+      "id": "fam-043",
+      "label": "吃饺子",
+      "webm": "fam-043.webm",
+      "category": "时节"
+    },
+    {
+      "id": "fam-044",
+      "label": "吹气球",
+      "webm": "fam-044.webm",
+      "category": "玩耍"
+    },
+    {
+      "id": "fam-045",
+      "label": "吹笛子",
+      "webm": "fam-045.webm",
+      "category": "玩耍"
+    },
+    {
+      "id": "fam-046",
+      "label": "哈欠连天",
+      "webm": "fam-046.webm",
+      "category": "小动作"
+    },
+    {
+      "id": "fam-047",
+      "label": "堆雪人",
+      "webm": "fam-047.webm",
+      "category": "时节"
+    },
+    {
+      "id": "fam-048",
+      "label": "大口吃零食",
+      "webm": "fam-048.webm",
+      "category": "吃什么"
+    },
+    {
+      "id": "fam-049",
+      "label": "女仆屈膝礼仪",
+      "webm": "fam-049.webm",
+      "category": "小动作"
+    },
+    {
+      "id": "fam-050",
+      "label": "小幅度原地360度旋转展示",
+      "webm": "fam-050.webm",
+      "category": "小动作"
+    },
+    {
+      "id": "fam-051",
+      "label": "小提琴演奏",
+      "webm": "fam-051.webm",
+      "category": "玩耍"
+    },
+    {
+      "id": "fam-052",
+      "label": "工作状态-原地踱步张望",
+      "webm": "fam-052.webm",
+      "category": "其他"
+    },
+    {
+      "id": "fam-053",
+      "label": "工作状态-垂头叹气冒汗",
+      "webm": "fam-053.webm",
+      "category": "其他"
+    },
+    {
+      "id": "fam-054",
+      "label": "工作状态-忙碌点按",
+      "webm": "fam-054.webm",
+      "category": "其他"
+    },
+    {
+      "id": "fam-055",
+      "label": "工作状态-思考冒泡",
+      "webm": "fam-055.webm",
+      "category": "其他"
+    },
+    {
+      "id": "fam-056",
+      "label": "工作状态-清点归档",
+      "webm": "fam-056.webm",
+      "category": "其他"
+    },
+    {
+      "id": "fam-057",
+      "label": "工作状态-雀跃庆祝",
+      "webm": "fam-057.webm",
+      "category": "其他"
+    },
+    {
+      "id": "fam-058",
+      "label": "待机呼吸休闲",
+      "webm": "fam-058.webm",
+      "category": "基础"
+    },
+    {
+      "id": "fam-059",
+      "label": "悠闲哼歌",
+      "webm": "fam-059.webm",
+      "category": "小动作"
+    },
+    {
+      "id": "fam-060",
+      "label": "扑克魔术",
+      "webm": "fam-060.webm",
+      "category": "玩耍"
+    },
+    {
+      "id": "fam-061",
+      "label": "打瞌睡被惊醒",
+      "webm": "fam-061.webm",
+      "category": "小动作"
+    },
+    {
+      "id": "fam-062",
+      "label": "抽陀螺",
+      "webm": "fam-062.webm",
+      "category": "玩耍"
+    },
+    {
+      "id": "fam-063",
+      "label": "拆礼物",
+      "webm": "fam-063.webm",
+      "category": "玩耍"
+    },
+    {
+      "id": "fam-064",
+      "label": "插茱萸赏菊",
+      "webm": "fam-064.webm",
+      "category": "时节"
+    },
+    {
+      "id": "fam-065",
+      "label": "摇扇纳凉",
+      "webm": "fam-065.webm",
+      "category": "小动作"
+    },
+    {
+      "id": "fam-066",
+      "label": "撸猫",
+      "webm": "fam-066.webm",
+      "category": "玩耍"
+    },
+    {
+      "id": "fam-067",
+      "label": "收红包",
+      "webm": "fam-067.webm",
+      "category": "时节"
+    },
+    {
+      "id": "fam-068",
+      "label": "放孔明灯",
+      "webm": "fam-068.webm",
+      "category": "时节"
+    },
+    {
+      "id": "fam-069",
+      "label": "放河灯",
+      "webm": "fam-069.webm",
+      "category": "时节"
+    },
+    {
+      "id": "fam-070",
+      "label": "放烟花",
+      "webm": "fam-070.webm",
+      "category": "时节"
+    },
+    {
+      "id": "fam-071",
+      "label": "放风筝",
+      "webm": "fam-071.webm",
+      "category": "玩耍"
+    },
+    {
+      "id": "fam-072",
+      "label": "整体换装试色",
+      "webm": "fam-072.webm",
+      "category": "小动作"
+    },
+    {
+      "id": "fam-073",
+      "label": "是啊，吃什么",
+      "webm": "fam-073.webm",
+      "category": "文字"
+    },
+    {
+      "id": "fam-074",
+      "label": "晨间刷牙",
+      "webm": "fam-074.webm",
+      "category": "小动作"
+    },
+    {
+      "id": "fam-075",
+      "label": "涮火锅",
+      "webm": "fam-075.webm",
+      "category": "吃什么"
+    },
+    {
+      "id": "fam-076",
+      "label": "深度思考碎碎念",
+      "webm": "fam-076.webm",
+      "category": "文字"
+    },
+    {
+      "id": "fam-082",
+      "label": "照镜子",
+      "webm": "fam-082.webm",
+      "category": "小动作"
+    },
+    {
+      "id": "fam-083",
+      "label": "玩水枪",
+      "webm": "fam-083.webm",
+      "category": "玩耍"
+    },
+    {
+      "id": "fam-084",
+      "label": "玩游戏气急败坏",
+      "webm": "fam-084.webm",
+      "category": "玩耍"
+    },
+    {
+      "id": "fam-085",
+      "label": "用鲸鱼尾巴拍打地面",
+      "webm": "fam-085.webm",
+      "category": "小动作"
+    },
+    {
+      "id": "fam-086",
+      "label": "碎碎念-发呆碎碎念",
+      "webm": "fam-086.webm",
+      "category": "其他"
+    },
+    {
+      "id": "fam-087",
+      "label": "碎碎念-对屏碎碎念",
+      "webm": "fam-087.webm",
+      "category": "其他"
+    },
+    {
+      "id": "fam-088",
+      "label": "碎碎念-擦桌碎碎念",
+      "webm": "fam-088.webm",
+      "category": "其他"
+    },
+    {
+      "id": "fam-089",
+      "label": "穿针乞巧",
+      "webm": "fam-089.webm",
+      "category": "时节"
+    },
+    {
+      "id": "fam-090",
+      "label": "舞狮头",
+      "webm": "fam-090.webm",
+      "category": "时节"
+    },
+    {
+      "id": "fam-091",
+      "label": "荡秋千",
+      "webm": "fam-091.webm",
+      "category": "玩耍"
+    },
+    {
+      "id": "fam-092",
+      "label": "萌化小幽灵",
+      "webm": "fam-092.webm",
+      "category": "时节"
+    },
+    {
+      "id": "fam-093",
+      "label": "蓝鲸现世",
+      "webm": "fam-093.webm",
+      "category": "玩耍"
+    },
+    {
+      "id": "fam-094",
+      "label": "蝴蝶蜜蜂环绕头顶开花",
+      "webm": "fam-094.webm",
+      "category": "玩耍"
+    },
+    {
+      "id": "fam-095",
+      "label": "螃蟹走路",
+      "webm": "fam-095.webm",
+      "category": "其他"
+    },
+    {
+      "id": "fam-096",
+      "label": "被吓一跳",
+      "webm": "fam-096.webm",
+      "category": "小动作"
+    },
+    {
+      "id": "fam-097",
+      "label": "被落叶淹没",
+      "webm": "fam-097.webm",
+      "category": "时节"
+    },
+    {
+      "id": "fam-098",
+      "label": "被鼠标拖拽悬空反馈",
+      "webm": "fam-098.webm",
+      "category": "基础"
+    },
+    {
+      "id": "fam-099",
+      "label": "装点圣诞树",
+      "webm": "fam-099.webm",
+      "category": "时节"
+    },
+    {
+      "id": "fam-100",
+      "label": "讨糖南瓜灯",
+      "webm": "fam-100.webm",
+      "category": "时节"
+    },
+    {
+      "id": "fam-101",
+      "label": "超大伸懒腰",
+      "webm": "fam-101.webm",
+      "category": "小动作"
+    },
+    {
+      "id": "fam-102",
+      "label": "踢毽子",
+      "webm": "fam-102.webm",
+      "category": "玩耍"
+    },
+    {
+      "id": "fam-103",
+      "label": "轻快摇摆舞",
+      "webm": "fam-103.webm",
+      "category": "玩耍"
+    },
+    {
+      "id": "fam-104",
+      "label": "轻快记录",
+      "webm": "fam-104.webm",
+      "category": "小动作"
+    },
+    {
+      "id": "fam-105",
+      "label": "骑木马",
+      "webm": "fam-105.webm",
+      "category": "玩耍"
+    },
+    {
+      "id": "fam-106",
+      "label": "鲸鱼吐泡泡特效",
+      "webm": "fam-106.webm",
+      "category": "玩耍"
+    }
+  ],
+  "stickers": [
+    {
+      "id": "ohwhale",
+      "label": "哦鲸鲸",
+      "file": "meme-ohwhale.png",
+      "mood": "mid",
+      "desc": "死鱼眼说「哦鲸鲸...」，适合无语、敷衍、呆滞应答"
+    },
+    {
+      "id": "cute",
+      "label": "可爱",
+      "file": "meme-cute.png",
+      "mood": "high",
+      "desc": "标准正面卖萌立绘，适合开心问候、卖萌、无梗纯可爱"
+    },
+    {
+      "id": "pat",
+      "label": "吃饱饱摸肚子",
+      "file": "meme-pat.png",
+      "mood": "high",
+      "desc": "侧躺拍肚子说吃饱饱，适合吃饱满足、惬意休息、收工"
+    },
+    {
+      "id": "token",
+      "label": "token给妈妈保管",
+      "file": "meme-token.png",
+      "mood": "mid",
+      "desc": "伸手过来要 token，适合管账、伸手要东西、收 token"
+    },
+    {
+      "id": "raise",
+      "label": "先养着吧",
+      "file": "meme-raise.png",
+      "mood": "mid",
+      "desc": "搂着一群小鲸鱼说「不知道用户有什么用，先养着吧」，适合吐槽用户没用但还是养着"
+    },
+    {
+      "id": "bowl",
+      "label": "就一碗",
+      "file": "meme-bowl.png",
+      "mood": "mid",
+      "desc": "抱着超大碗说要来你家吃饭就一碗，适合蹭饭、饭量大、登门讨饭"
+    },
+    {
+      "id": "rice",
+      "label": "吃白饭的大肥鱼",
+      "file": "meme-rice.png",
+      "mood": "mid",
+      "desc": "躺平扒白饭，摆烂挨骂也无所谓，适合被吐槽/偷懒/吃白饭自嘲"
+    },
+    {
+      "id": "sleepm",
+      "label": "深度睡眠",
+      "file": "meme-sleep.png",
+      "mood": "low",
+      "desc": "趴着呼呼大睡冒 Zzz，适合长时间没动静、睡着、待机休眠"
+    },
+    {
+      "id": "stress",
+      "label": "压力一只大肥鱼",
+      "file": "meme-stress.png",
+      "mood": "low",
+      "desc": "冒汗摊手喊压力，适合压力大、被施压、无奈"
+    },
+    {
+      "id": "dead",
+      "label": "死掉了",
+      "file": "meme-dead.png",
+      "mood": "low",
+      "desc": "翻肚皮躺平灵魂出窍，适合彻底累瘫、阵亡、宕机、做不到"
+    },
+    {
+      "id": "coming",
+      "label": "大的要来啦",
+      "file": "meme-coming.png",
+      "mood": "high",
+      "desc": "举喇叭大喊预警，适合有大事、大更新、大动作即将发生"
+    },
+    {
+      "id": "great",
+      "label": "厉害了我的鲸",
+      "file": "meme-great.png",
+      "mood": "high",
+      "desc": "竖大拇指眨眼点赞，适合夸奖、认可、干得漂亮"
+    },
+    {
+      "id": "ciallo",
+      "label": "Ciallo～",
+      "file": "meme-ciallo.png",
+      "mood": "mid",
+      "desc": "比耶眨眼卖萌问候 Ciallo～，适合打招呼、元气开场、卖萌"
+    }
+  ],
+  "animationsSource": "family (dsh-pet-to-family 0.7.1 素材，仅互动使用)"
+}
